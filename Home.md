@@ -19,6 +19,7 @@ ____________
 ____________
 ## ;     
 ### Semicolon
+Separator
 ____________
 ## _     
 ### Separator. Lets you concatenate commands.
