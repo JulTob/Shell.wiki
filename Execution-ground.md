@@ -1,0 +1,9 @@
+# Execution ground
+
+    &[Cmd]    Sends to background
+    Ctrl+Z    Stopped
+    Ctrl+C    Halt
+    jobs      Lists process on execution (running, on the background, or stopped)
+
+    bg        Sends to background
+    fg        Brings to foreground
