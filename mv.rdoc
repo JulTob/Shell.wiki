@@ -1,0 +1,10 @@
+= mv
+===     Move!
+  
+    mv [file] [destination]        Moves file to that path
+    mv ReadMe.txt ../readme.txt    Moves ReadMe.txt to father directory
+    mv ReadMe.txt Dir/             Moves ReadMe.txt to Dir
+    mv Documents/*.txt Documents/Secret  
+                                   Moves all txt files to Secret, in Documents
+    mv Secrets/*txt                Moves all the txt files of Secrets to the current directory
+    mv * ..                        Moves ALL files to parent directory
