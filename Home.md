@@ -45,27 +45,6 @@ Append the output of command to the file, add at the end
 ##   `[command] | [command]`
 PIPE command. Takes output of left command as input of right command.
 
-ls:
-__    List command    Lists the content of a folder   
-  ls        Lists current folder/directory
-  ls .      Lists current folder/directory
-  ls ~      Lists My Home Directory
-  ls Direct Lists the directory "Direct"
-  
-  ls -a     Show hidden directories and files which start with "."
-  ls -l     Long listing: Access Permissions, last modified date...
-  ls -t     Time sort by last modified
-  ls -alt   The three previous ones
-  ls -al
-  ls -at
-  ls -lt    
-  ls -tl 
-  ....      Should be obvious
-  
-  ls ReadMe.txt     Checks if ReadMe.txt exists /error message
-  ls *.txt          Checks all files with that extension (.txt)
-  ls Read*          Checks all files that start with Read
-  
   
 pwd:    Print Working Directory
 ___
