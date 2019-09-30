@@ -9,7 +9,7 @@
 
 3 Octal: `UGO`
     
-## chmod 
+## chmod   
 Change modes 
 
     chmod 752 
@@ -34,7 +34,7 @@ Change owner
 ## whoami
 Current User
 
-##groups
+## groups
 
 Shows user's groups
 
