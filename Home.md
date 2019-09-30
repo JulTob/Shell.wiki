@@ -46,17 +46,6 @@ Append the output of command to the file, add at the end
 PIPE command. Takes output of left command as input of right command.
 
 
-   
-   
-mv:     Move!
-__  
-   mv [file] [destination]        Moves file to that path
-   mv ReadMe.txt ../readme.txt    Moves ReadMe.txt to father directory
-   mv ReadMe.txt Dir/             Moves ReadMe.txt to Dir
-   mv Documents/*.txt Documents/Secret  Moves all txt files to Secret, in Documents
-   mv Secrets/*txt                Moves all the txt files of Secrets to the current directory
-   mv * ..                        Moves ALL files to parent directory
-
 rm:   Remove
 ==
   rm ReadMe.txt     removes ReadMe.txt (no trash can)
