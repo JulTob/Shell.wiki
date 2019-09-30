@@ -46,16 +46,7 @@ Append the output of command to the file, add at the end
 PIPE command. Takes output of left command as input of right command.
 
       
-wc:     Word Count
-__
-  wc [file]       Counts lines words and characters (in that order) in file
-  wc ReadMe.txt   Counts words in file
-  wc -l ReadMe.txt   Counts lines in file
-  wc -w ReadMe.txt   Counts words in file 
-  wc -c ReadMe.txt   Counts words in file
-  
-  wc -l ReadMe.txt > Word_Count.txt     Reads the number of lines and stores in Word_Count.txt
-      
+
       
 Permission Settings:
            whoami: Returns user name
