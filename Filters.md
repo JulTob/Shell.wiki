@@ -26,4 +26,4 @@ Uniq results
 
 ## grep
 Patern search
-     ls ~ | grep .
+     ls ~ | grep jpg
