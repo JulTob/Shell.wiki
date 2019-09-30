@@ -45,16 +45,3 @@ Append the output of command to the file, add at the end
 ##   `[command] | [command]`
 PIPE command. Takes output of left command as input of right command.
 
-
-      
-Shell Scripts
-_____________  Shell commands as programming language
-# in file .bash_profile
-PATH=$PATH:Users/student/bin
-
-   ...............
-   #In Linux
-   if (-f ~/.bashrc ] ; then
-      source ~/.bashrc
-   fi
-   ...............
