@@ -24,12 +24,6 @@ ____________
 ### Separator. Lets you concatenate commands.
 
 
-man:    Manual about the shell call
-____
-            man echo        Tells you about "echo"
-            man 2 echo      Tells you more actualized about echo
-            apropos: search in manual
-
 echo:   Writes input text to output
 ____
     echo Julio      Writes "Julio" on std-output
