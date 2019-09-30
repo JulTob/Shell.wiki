@@ -1,0 +1,7 @@
+=  cp
+====   Copy 
+
+   cp [file] [path]           Copies a file into that path
+   cp ReadMe.txt .secret      Copies ReadMe into .secret, a hidden directory
+   cp ReadMe.txt WriteMe.txt  Overwrites a destination file
+   
