@@ -1,5 +1,6 @@
-To move around the folders' tree.
-##Commands
+To move around the folders' tree. 
+
+## Commands
     pwd     Print Workinf Directory
     ls      Show content of directory
     touch   Build a file 
