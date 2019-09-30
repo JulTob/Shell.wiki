@@ -1,0 +1,9 @@
+=  rm
+===   Remove
+
+  rm ReadMe.txt     removes ReadMe.txt (no trash can)
+  rm -i ReadMe.txt  removes interactive
+  rm -rf            removes present directory and ALL THE FILES
+  rm 'ReadMe.txt' 'EatMe.shorts'  
+                    removes both files
+  rm *Me.*          removes any file with "Me." in name
