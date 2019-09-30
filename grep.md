@@ -12,3 +12,6 @@
      grep -n shell 'dictionary.txt'         line where found
      grep -i shell 'dictionary.txt'         ignore case sensitivity
      grep -w shell 'dictionary.txt'         lines WITHOUT pattern
+
+### Metacharacters for patterns 
+    .    Not an end of line     ma.      man max mar ...
