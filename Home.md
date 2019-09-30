@@ -46,14 +46,6 @@ Append the output of command to the file, add at the end
 PIPE command. Takes output of left command as input of right command.
 
 
-Shell's General Variables
-_________________________
-    
-                  [variablename]=[Value]
-                  $[variablename]           Reference to variable value
-                  numbers='one two three'   Makes a list 
-                  echo $numbers             Prints the list as writen
-                  
       
 Shell Scripts
 _____________  Shell commands as programming language
