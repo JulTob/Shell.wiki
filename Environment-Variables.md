@@ -8,11 +8,11 @@
 
 ***
 
-`$COLUMNS`    
-##### The columns size
+`$HOME`    
+##### Personal directory
 ___
-`$LINES `     
-##### The Lines size.
+`$HOSTNAME `     
+##### Machine's name
 ___
 ` $PATH`       
 ##### Where your Program Files are
@@ -22,9 +22,23 @@ ___
 ###### Adds the new PATH to search as a Shell's Variable (will be lost when closed)
 
 ___
+`$SHELL`    
+##### Default shell
+___
+`$TERM`    
+##### Terminal type
+___
 `$LOGNAME`    
 ##### User's name logged in
-
+___
+`$USER`    
+##### User's name
+___
+`$COLUMNS`    
+##### The columns size
+___
+`$LINES `     
+##### The Lines size.
 
 
 # General Variables
