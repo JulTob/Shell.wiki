@@ -1,0 +1,11 @@
+= wc
+===  Word Count
+
+  wc [file]          Counts lines words and characters (in that order) in file
+  wc ReadMe.txt      Counts words in file
+  wc -l ReadMe.txt   Counts lines in file
+  wc -w ReadMe.txt   Counts words in file 
+  wc -c ReadMe.txt   Counts words in file
+.
+  wc -l ReadMe.txt > Word_Count.txt    Reads the number of lines and stores in Word_Count.txt
+      
