@@ -1,11 +1,22 @@
 # Shell Scripts
- ### Shell commands as programming language
+ #### Shell commands as a script
 
-`# in file .bash_profile`   
-`PATH=$PATH:Users/student/bin`
+They start with  
+`       #! `
+
+And the kind of shell to execute
+
+`#!/bin/sh`
+
+#### Number of arguments
+    $#
+
+#### Arguments
+     $0   Name of script
+     $1   Arguments
+     $2
 
 
-`   #In Linux`    
-   `if (-f ~/.bashrc ] ; then`   
-      `source ~/.bashrc`   
-   `fi`  
+### Exit
+     exit 0     No errors
+     exit n     Some error (check Error codes)
