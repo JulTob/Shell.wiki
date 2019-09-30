@@ -45,13 +45,6 @@ Append the output of command to the file, add at the end
 ##   `[command] | [command]`
 PIPE command. Takes output of left command as input of right command.
 
-
-
-curl:     C- URL, See URL. 'Downloads' a webpage (sourcecode)
-____
-     curl 'http://google.com'                     Prints sourcecode of the page
-     curl -L 'http://google.com'                  Follow redirects
-     curl -o google.html -L 'http://google.com'   Goes to Google and downloads the sourcecode into the file "google.html"
      
 grep:    Global Regular Expression Print
 ____    Returns the lines of file with certain data pattern (word)
