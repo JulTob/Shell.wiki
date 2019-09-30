@@ -46,11 +46,6 @@ Append the output of command to the file, add at the end
 PIPE command. Takes output of left command as input of right command.
 
   
-pwd:    Print Working Directory
-___
-    pwd     Prints path of current directory
-    
-    
     
 cd:     Change Directory
 __
