@@ -1,6 +1,6 @@
 # grep
 ##     Global Regular Expression Print
-###     Returns the lines of file with certain data pattern (word)
+####     Returns the lines of file with certain data pattern (word)
 
      grep [OPTIONS] PATTERN [FILE...]
      grep shell 'dictionary.txt'            Returns all the lines with 'shell' at some place (seashell, shellac...)
@@ -15,3 +15,14 @@
 
 ### Metacharacters for patterns 
     .    Not an end of line     ma.      man max mar ...
+    []   Any of                 ma[nNx]  man max 
+    [^]  Except any of          ma[^x]   man mar ...
+    *    Anything, 0 or more    *        a b c d ... 
+                                m*an     an man mman
+    +    1 or more of           m+an     man mman
+    ?    0 or 1 of              m?an     an man
+    {min,Max}  Between          {a,z}    an ban dan ...
+    |    OR 
+    \    special characters
+    ^    At start of line        ^de     de la mancha de ...
+    $    At end of line          ,$      ... he said,                                  
