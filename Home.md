@@ -45,31 +45,7 @@ Append the output of command to the file, add at the end
 ##   `[command] | [command]`
 PIPE command. Takes output of left command as input of right command.
 
-      
-
-      
-Permission Settings:
-           whoami: Returns user name
-           ======
-           Classes of permission
-                  directory?: 1  
-                  ¬¬¬¬¬¬¬¬¬¬
-                  User: 2,3,4
-                  ¬¬¬¬
-                  Group: 5,6,7
-                  ¬¬¬¬¬
-                  others: 8,9,10
-                  ¬¬¬¬¬¬
-           See permissions with ls -l :    -rwxr--r--
-                  d: directory
-                  r: read
-                  w: write
-                  x: execute
-                
-    Change permissions:
-        chmod g+w ReadMe.txt      Adds writting permission to group
-        chmod g-w ReadMe.txt      Removes writting permission to group
-         
+   
          
 date:
 _____      Returns the date
