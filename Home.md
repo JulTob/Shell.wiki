@@ -46,15 +46,6 @@ Append the output of command to the file, add at the end
 PIPE command. Takes output of left command as input of right command.
 
 
-rm:   Remove
-==
-  rm ReadMe.txt     removes ReadMe.txt (no trash can)
-  rm -i ReadMe.txt  removes interactive
-  rm -rf            removes present directory and ALL THE FILES
-  rm 'ReadMe.txt' 'EatMe.shorts'  removes both files
-  rm *Me.*          removes any file with "Me." in name
-  
-
 rmdir: Removes EMPTY Directory
 _____
       rmdir [Directory]    
