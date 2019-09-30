@@ -19,10 +19,11 @@ ____________
 ____________
 ## ;     
 ### Semicolon
-Separator
+ Separator. Lets you concatenate commands.
 ____________
-## _     
-### Separator. Lets you concatenate commands.
+## **_Tab_**     
+### Autocomplete
+Assistance to complete the command
 ____________
 #  Redirections:
 ## `[command] > [file]`  
