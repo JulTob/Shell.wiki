@@ -47,11 +47,6 @@ PIPE command. Takes output of left command as input of right command.
 
 
      
-     
-touch:      Make a file 
-_____
-     touch ReadMe.txt       Creates the file ReadMe.txt in the current directory
-
 
 cp:     Copy 
 __
