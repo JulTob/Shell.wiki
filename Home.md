@@ -45,14 +45,7 @@ Append the output of command to the file, add at the end
 ##   `[command] | [command]`
 PIPE command. Takes output of left command as input of right command.
 
-  
-  
-mkdir:      Make Directory, build directory in current folder
-_____
-     mkdir Secrets    Will build the folder Secrets in current directory
-     mkdir .secret    Makes a hidden directory: .secret
-     mkdir Documents/Secret    Makes a Secret directory inside Documents
-     
+
      
      
 touch:      Make a file 
