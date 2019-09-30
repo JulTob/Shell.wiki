@@ -7,3 +7,4 @@
 
     bg        Sends to background
     fg        Brings to foreground
+    kill      Halts a process
