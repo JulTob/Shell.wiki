@@ -1,15 +1,17 @@
-# SHEL
-    Interpreter
-    Comands are little programs
-
-Basic shells:
+# SHELL
+###     Interpreter
+###     Comands are little programs
 _____________
 
-$:    Shell Prompt:
-_           Shell Expects commands
+# Basic shells:
 
-'single quotes'
-_______________   Literally whats inside the ''
+## $
+Shell Prompt:
+- Shell Expects commands
+
+_______________
+## 'single quotes'
+   Literally whats inside the ''
            cd '..' goes to a directory named ..
 
 [sqbrackets]   Arguments for notes
