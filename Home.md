@@ -46,18 +46,6 @@ Append the output of command to the file, add at the end
 PIPE command. Takes output of left command as input of right command.
 
 
-
-Shell's Environment Variables
-_______________
-$COLUMNS    The columns size
-$LINES      The Lines size
-$PATH       Where your Program Files are
-            Add a directory to your path:
-            PATH=$PATH:/new/dir/here     Adds the new PATH to search as a Shell's Variable (will be lose when closed)
-$LOGNAME    User's name logged in
-
-
-
 Shell's General Variables
 _________________________
     
