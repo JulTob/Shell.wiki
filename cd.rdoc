@@ -1,0 +1,9 @@
+=  cd
+===   Change Directory
+
+  cd Downloads        Will take you from /Users/user to /Users/user/Downloads , for example
+  cd Downloads/       Will take you from /Users/user to /Users/user/Downloads , for example
+  cd ..               Will take you up to father directory, back to /Users/user in the example
+  cd                  Will take you to Home directory
+  cd ~                Will take you to Home directory
+  
