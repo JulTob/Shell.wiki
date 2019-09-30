@@ -45,12 +45,6 @@ Append the output of command to the file, add at the end
 ##   `[command] | [command]`
 PIPE command. Takes output of left command as input of right command.
 
-
-rmdir: Removes EMPTY Directory
-_____
-      rmdir [Directory]    
-      
-      
       
 wc:     Word Count
 __
