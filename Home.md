@@ -11,14 +11,17 @@ Shell Prompt:
 
 _______________
 ## 'single quotes'
-   Literally whats inside the ''
-           cd '..' goes to a directory named ..
-
-[sqbrackets]   Arguments for notes
+###    Literally whats inside the ''
+-           cd '..' goes to a directory named ..
 ____________
-
-;     Semicolon
-_     Separator. Lets you concatenate commands.
+## [sqbrackets]   
+### Arguments for notes
+____________
+## ;     
+### Semicolon
+____________
+## _     
+### Separator. Lets you concatenate commands.
 
 
 man:    Manual about the shell call
