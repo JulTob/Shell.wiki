@@ -46,9 +46,6 @@ Append the output of command to the file, add at the end
 PIPE command. Takes output of left command as input of right command.
 
 
-         
-whoami:     Returns the user
-______
 
 curl:     C- URL, See URL. 'Downloads' a webpage (sourcecode)
 ____
