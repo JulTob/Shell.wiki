@@ -1,5 +1,11 @@
 # Environment Variables
 
+    export [variablename]=[Value]  Builds or rebuilds a var
+    $[variablename]                Reference to variable value
+    export [var]=...:[var]         Appends
+    env                            Shows all environment variables 
+    echo $[var]                    Shows value of var
+
 ***
 
 `$COLUMNS`    
@@ -18,3 +24,12 @@ ___
 ___
 `$LOGNAME`    
 ##### User's name logged in
+
+
+
+# General Variables
+
+    [variablename]=[Value]         Builds or rebuilds a var
+    $[variablename]                Reference to variable value
+    numbers='one two three'        Makes a list 
+    echo $numbers                  Prints the list as writen
