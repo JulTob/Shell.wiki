@@ -7,6 +7,11 @@ To move around the folders' tree.
     cp      Copy a file
     mv      Rename and/or move a file
     rm      Deletes a file
+    cd      Change to directory
+    mkdir   Make a directory
+    rmdir   Removes a directory
+    du      Data of Use
+
 
 ## Special directories
 
