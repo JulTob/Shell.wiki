@@ -46,15 +46,6 @@ Append the output of command to the file, add at the end
 PIPE command. Takes output of left command as input of right command.
 
   
-    
-cd:     Change Directory
-__
-  cd Downloads        Will take you from /Users/user to /Users/user/Downloads , for example
-  cd Downloads/       Will take you from /Users/user to /Users/user/Downloads , for example
-  cd ..               Will take you up to father directory, back to /Users/user in the example
-  cd                  Will take you to Home directory
-  cd ~                Will take you to Home directory
-  
   
 mkdir:      Make Directory, build directory in current folder
 _____
