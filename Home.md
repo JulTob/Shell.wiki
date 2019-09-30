@@ -45,11 +45,6 @@ Append the output of command to the file, add at the end
 ##   `[command] | [command]`
 PIPE command. Takes output of left command as input of right command.
   
-    
-cat:    Concatenate: Reads file and displays in the output
-___
-        cat ReadMe.txt                    Now it would say "Julio" on terminal (std-output)
-        cat ReadMe.txt > WriteMe.txt      Now it would write from ReadMe.txt to WriteMe.txt 
 
 less: 
 _____ Shows less than cat, one screenfull
