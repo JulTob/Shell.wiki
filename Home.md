@@ -45,10 +45,7 @@ Append the output of command to the file, add at the end
 ##   `[command] | [command]`
 PIPE command. Takes output of left command as input of right command.
 
-   
-         
-date:
-_____      Returns the date
+
          
 whoami:     Returns the user
 ______
