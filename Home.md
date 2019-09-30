@@ -47,16 +47,6 @@ PIPE command. Takes output of left command as input of right command.
 
 
 
-alias
-_____   Renames a command
-
-        alias     shows all aliases
-        alias shellme= 'grep shell 'dictionary.txt''
-        alias ll='ls -la' 
-                          save in .bash_profile to have them permanently
-
-
-
 Shell's Environment Variables
 _______________
 $COLUMNS    The columns size
