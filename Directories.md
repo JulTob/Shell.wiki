@@ -1,4 +1,12 @@
 To move around the folders' tree.
+##Commands
+    pwd     Print Workinf Directory
+    ls      Show content of directory
+    touch   Build a file 
+    cp      Copy a file
+    mv      Rename and/or move a file
+    rm      Deletes a file
+
 ## Special directories
 
     .    Working directory
