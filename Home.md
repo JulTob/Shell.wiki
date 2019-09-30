@@ -46,13 +46,6 @@ Append the output of command to the file, add at the end
 PIPE command. Takes output of left command as input of right command.
 
 
-     
-
-cp:     Copy 
-__
-   cp [file] [path]           Copies a file into that path
-   cp ReadMe.txt .secret      Copies ReadMe into .secret, a hidden directory
-   cp ReadMe.txt WriteMe.txt  Overwrites a destination file
    
    
 mv:     Move!
