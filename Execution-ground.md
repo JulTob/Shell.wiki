@@ -11,4 +11,4 @@
 
     
     `fg %2`  brings forward second process
-    `fg %2`  kills second process
+    `kill %2`  kills second process
