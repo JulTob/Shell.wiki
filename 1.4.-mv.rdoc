@@ -1,5 +1,5 @@
 = mv
-===     Move!
+===     Move and rename
   
     mv [file] [destination]        Moves file to that path
     mv ReadMe.txt ../readme.txt    Moves ReadMe.txt to father directory
