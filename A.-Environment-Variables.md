@@ -34,6 +34,9 @@ ___
 `$USER`    
 ##### User's name
 ___
+`$?`    
+##### Error respones
+___
 `$COLUMNS`    
 ##### The columns size
 ___
