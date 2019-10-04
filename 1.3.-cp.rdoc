@@ -5,3 +5,14 @@
    cp ReadMe.txt .secret      Copies ReadMe into .secret, a hidden directory
    cp ReadMe.txt WriteMe.txt  Overwrites a destination file
    
+```shell
+cp -r /tmp .
+Copy the directory tmp to current directory
+
+cp /tmp/* .
+Copy files from tmp into present directory.
+
+cp -r /usr/share/example_file $HOME/tests
+Copy directory example_file into the home directory of present user's test directory.
+
+```
