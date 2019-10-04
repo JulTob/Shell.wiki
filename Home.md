@@ -1,5 +1,10 @@
 # SHELL
-###     Interpreter
+Write Programs that do one thing, and well.
+
+
+##     Unix Text Interface
+Case sensitive script programming language.
+
 ###     Comands are little programs
 _____________
 
