@@ -8,3 +8,9 @@
                                    Moves all txt files to Secret, in Documents
     mv Secrets/*txt                Moves all the txt files of Secrets to the current directory
     mv * ..                        Moves ALL files to parent directory
+
+```shell 
+    -f to force move them and overwrite files without checking with the user.
+    -i to prompt confirmation before overwriting files.
+
+```
