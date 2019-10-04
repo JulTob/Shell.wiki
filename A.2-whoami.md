@@ -1,2 +1,0 @@
-# whoami
-##      Returns the user
