@@ -1,4 +1,6 @@
 # ls
+List files in a directory.
+
 #### List command    Lists the content of a folder   
 
   ls        Lists current folder/directory
@@ -8,9 +10,13 @@
   
   ls -a     Show hidden directories and files which start with "."
   ls -l     Long listing: Access Permissions, last modified date...
+  ls -lh    List long format, human readable.
   ls -t     Time sort by last modified
-  ls -alt   The three previous ones
+  ls -halt  The 4 previous ones
   ls -G     Enable colourized output.
+  ls -R     list recursively.
+  ls -d     List directory, not content.
+
 
   
   ls ReadMe.txt     Checks if ReadMe.txt exists /error message
