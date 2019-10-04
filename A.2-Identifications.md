@@ -13,5 +13,9 @@ uname -a
 # hostname
 ## Machine name.
 
+# w
+## Users connected to the machine.
+
+
 # pwd
 ## Present working Directory.
