@@ -4,7 +4,8 @@
   rm ReadMe.txt     removes ReadMe.txt (no trash can)
   rm -i ReadMe.txt  removes interactive
   rm -r             removes present directory and ALL THE FILES
-  rm -rf            removes present directory and ALL THE FILES without asking for permisszion 
+  rm -rf            removes present directory and ALL THE FILES without asking for permission
+  rm -r dir         removes "dir" directory and ALL THE FILES 
   rm 'ReadMe.txt' 'EatMe.shorts'  
                     removes both files
   rm *Me.*          removes any file with "Me." in name
