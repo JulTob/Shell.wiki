@@ -1,5 +1,6 @@
 # Super user
 ### The root user. Also called Super User.
+These are all super user commands
 
 ## su
 Makes you super user.
