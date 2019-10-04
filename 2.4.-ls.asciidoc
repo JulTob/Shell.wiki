@@ -10,11 +10,8 @@
   ls -l     Long listing: Access Permissions, last modified date...
   ls -t     Time sort by last modified
   ls -alt   The three previous ones
-  ls -al
-  ls -at
-  ls -lt    
-  ls -tl 
-  ....      Should be obvious
+  ls -G     Enable colourized output.
+
   
   ls ReadMe.txt     Checks if ReadMe.txt exists /error message
   ls *.txt          Checks all files with that extension (.txt)
