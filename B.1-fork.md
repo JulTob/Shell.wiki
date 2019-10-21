@@ -19,3 +19,19 @@ En caso de éxito, se devuelve el PID del proceso hijo en el hilo de ejecución 
 En  caso de fallo, se devolverá un -1 en el contexto del padre, no se creará ningún proceso hijo, y se pondrá en _errno_ un valor apropiado. 
 
 El punto del programa padre donde el proceso hijo comienza su ejecución es justo en el retorno de la función fork, al igualqueocurre con el padre.
+
+
+```c
+pid = fork();   
+if (pid == -1){   
+         perror("");   
+         return -1;   
+ }          
+ elseif (pid == 0){ /* Child */   
+         execvp(cmd->name, cmd->args);   
+         perror(cmd->name);   
+         exit(EXIT_FAILURE);  
+ }         
+ else /* Parent */  
+         child_pid = wait(&status);
+```
