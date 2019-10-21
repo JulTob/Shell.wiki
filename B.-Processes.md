@@ -1,4 +1,4 @@
-# Process
+# Processes
 
      ps             Information about processes
      ps -aux        Verbose
