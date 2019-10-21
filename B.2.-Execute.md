@@ -21,7 +21,7 @@ Casi todos los atributos del proceso se conservan.
 
 Por defecto, los descriptores de fichero se mantienen abiertos. 
 
-En caso de éxito, exec no retorna. En caso de error, se retorna un -1 y la variable errno toma el valor del error.
+En caso de éxito, `exec` no retorna. En caso de error, se retorna un -1 y la variable errno toma el valor del `error`.
 
 ```c
 // Para ejecutar:  $/bin/ls -l /usr/include
